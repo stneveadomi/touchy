@@ -1,0 +1,11 @@
+{
+	"id": "touchy",
+	"name": "Touchy",
+	"version": "1.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "Automatically adds a 'touched' date to frontmatter when files are modified",
+	"author": "Steven Neveadomi",
+	"authorUrl": "neveadomi.com",
+	"fundingUrl": "",
+	"isDesktopOnly": false
+}
